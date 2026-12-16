@@ -1,7 +1,7 @@
 # 🏠 Labo 01 · Réseau domestique
 
-**Cours** : Premiers pas avec Cisco Packet Tracer (Cisco Networking Academy), module 2
-**Outil** : Cisco Packet Tracer, espace de travail Logique
+- **Cours** : Premiers pas avec Cisco Packet Tracer (Cisco Networking Academy), module 2
+- **Outil** : Cisco Packet Tracer, espace de travail Logique
 
 ## 🎯 Objectif
 
